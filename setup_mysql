@@ -1,0 +1,56 @@
+Step 1: MySQL Installer (Recommended)
+🔹 Step 1: Download MySQL
+
+Open browser
+
+Go to mysql.com
+
+Click Downloads
+
+Select MySQL Installer for Windows
+
+Download MySQL Installer (Community)
+----------------------------------------------------------------------------------------------
+Step 2: Run Installer
+
+Double-click the .msi file
+
+Click Next
+
+Choose Developer Default or Server Only
+
+Click Execute → wait for installation
+-----------------------------------------------------------------------------------------------
+Step 3: Configuration (Important)
+
+Config Type: Development Computer
+
+Port: 3306 (default)
+
+Authentication:
+✔ Use Strong Password Encryption
+
+Set Root Password → remember this!
+
+-----------------------------------------------------------------------------------------------
+Step 4: Verify Installation
+Open Command Prompt
+mysql -u root -p
+-----------------------------------------------------------------------------------------------
+
+If mysql Command Not Recognized (Fix PATH)
+Add MySQL to Environment Variables
+
+Search Environment Variables
+
+Edit Path
+
+Add:C:\Program Files\MySQL\MySQL Server 8.0\bin
+
+check mysql --version
+-----------------------------------------------------------------------------------------------
+Direct Run (Without PATH)
+
+"C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql" -u root -p
+check mysql --version
+-----------------------------------------------------------------------------------------------
